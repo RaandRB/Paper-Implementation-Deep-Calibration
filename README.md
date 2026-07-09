@@ -1,1 +1,1 @@
-An implementation notebook of deep calibration, on the 4FPDV model.
+Built a neural network-based calibration routine for the 4-Factor Path-Dependent Volatility (4FPDV) model, learning to map option market data to model parameters faster than traditional numerical calibration.
